@@ -8,6 +8,9 @@ PROMPTS = [
     "Translate to Persian: 'Please summarize the report by Friday.'",
     "What does the word 'summarize' mean?",
     "هوش مصنوعی در حال تغییر دنیاست.",
+    "The weather was terrible during our trip last week.",
+    "اگر ۳ کیلو سیب ۱۲۰ هزار تومان باشد، ۵ کیلو چقدر می‌شود؟",
+    "Can you help me with this?",
 ]
 
 router_llm = build_router_llm()
