@@ -1,0 +1,17 @@
+[
+  {"prompt": "صبح بخیر! امروز حالت چطور است؟", "skills": ["general_chat"]},
+  {"prompt": "Can you recommend a good book for a long flight?", "skills": ["general_chat"]},
+  {"prompt": "Summarize this paragraph: Our team met on Monday to review the budget. Spending was higher than planned, mainly because of travel, so we agreed to cut trips next quarter.", "skills": ["summarizer"]},
+  {"prompt": "این متن را خلاصه کن: شرکت ما امسال دو محصول جدید عرضه کرد و فروش بیست درصد بیشتر از سال گذشته بود، اما هزینه‌های تبلیغات هم افزایش یافت.", "skills": ["summarizer"]},
+  {"prompt": "«I will call you tomorrow» را به فارسی ترجمه کن", "skills": ["translator"]},
+  {"prompt": "How do you say «خسته نباشید» in English?", "skills": ["translator"]},
+  {"prompt": "What is the square root of 1764?", "skills": ["calculator"]},
+  {"prompt": "حقوق من ۲۵ میلیون تومان است و ۱۰ درصد افزایش پیدا کرده. حقوق جدیدم چقدر است؟", "skills": ["calculator"]},
+  {"prompt": "Give me the gist of this and put it in Persian: The museum will close for repairs in March and reopen in June with a new science wing.", "skills": ["summarizer", "translator"], "chained": true},
+  {"prompt": "سلام! لطفاً ۱۲۵ ضربدر ۸ را حساب کن و بگو حالت چطور است.", "skills": ["calculator", "general_chat"]},
+  {"prompt": "Translate 'see you soon' into Persian and tell me what 144 divided by 12 is.", "skills": ["translator", "calculator"]},
+  {"prompt": "فردا ساعت نه جلسه داریم.", "skills": []},
+  {"prompt": "Numbers.", "skills": []},
+  {"prompt": "What is a percentage?", "skills": ["general_chat"]},
+  {"prompt": "Translate to English: «لطفاً دو به علاوه دو را حساب کن»", "skills": ["translator"]}
+]
