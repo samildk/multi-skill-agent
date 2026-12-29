@@ -25,11 +25,14 @@ def _messages(system: str, request: str, previous: str | None):
     return [("system", system), ("human", request)]
 
 
+def is_persian(text: str) -> bool:
+    return bool(re.search(r"[آ-ی]", text))
+
+
 def _calculation_failed(request: str) -> str:
-    if re.search(r"[آ-ی]", request):
+    if is_persian(request):
         return "نتوانستم این محاسبه را انجام دهم."
     return "I could not perform that calculation."
-
 
 def _run_calculator(request: str, previous: str | None, llm) -> str:
     caller = llm.bind_tools([calculate_tool], tool_choice="calculate")
